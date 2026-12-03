@@ -1,0 +1,10 @@
+{
+ "as_of": "2026-12-03T17:00:00+05:30",
+ "trade_date": "2026-12-03",
+ "max_quote_age_hours": 24,
+ "new_issue": {
+  "bond_id": "NEW-AA-7.95-2031",
+  "target_quantity": 2500,
+  "demand_segment": "AA_CORP_5Y"
+ }
+}
