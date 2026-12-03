@@ -1,8 +1,8 @@
 **Submission Header:** Problem 1 – High-Precision Bond Pricing Engine
 **Candidate Name:** Ayush Deshmukh
-**Institution & Roll Identifier:** [College Name] | 23BCE11255
+**Institution & Roll Identifier:** Vellore Institute of Technology | 23BCE11255
 **GitHub Repository Link:** https://github.com/Ayush1Deshmukh/yubi
-**Target Commit Hash:** [SHA]
+**Target Commit Hash:** 11b9083d0c5095ffb898381a9228fb45544d24e7
 
 ## 1. Problem Definition
 Turn term sheets and noisy market data into reproducible, settlement-grade prices and risk across conventions (day counts, calendars, stubs, ex-coupon, amortisation, calls), fast enough for book-wide stress runs and live ticks, and linked to investor demand.
