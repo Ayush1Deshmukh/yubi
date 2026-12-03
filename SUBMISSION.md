@@ -2,7 +2,7 @@
 **Candidate Name:** Ayush Deshmukh
 **Institution & Roll Identifier:** Vellore Institute of Technology | 23BCE11255
 **GitHub Repository Link:** https://github.com/Ayush1Deshmukh/yubi
-**Target Commit Hash:** 11b9083d0c5095ffb898381a9228fb45544d24e7
+**Target Commit Hash:** e5d6d14a590458582973be6942155e07be771d42
 
 ## 1. Problem Definition
 Turn term sheets and noisy market data into reproducible, settlement-grade prices and risk across conventions (day counts, calendars, stubs, ex-coupon, amortisation, calls), fast enough for book-wide stress runs and live ticks, and linked to investor demand.
@@ -65,7 +65,7 @@ CLI (`run/replay/bench/serve/demo`), JSON HTTP API, Markdown report, CSV/JSON ou
   3. Grid memory. Remedy: stream buckets in float32.
 
 ## 8. AI Assistance Audit Log
-**Tools:** [name the AI assistant(s) used]. All output was reviewed and test-verified.
+**Tools:** An agentic LLM coding assistant (CLI). All output was reviewed and test-verified.
 
 1. **Vectorised Newton returned wrong roots.** At convergence `nxt==x==lo` tripped the bracket guard, bisecting the answer away while the residual check marked it done. The parity invariant exposed yield errors of 4.9. Fix: freeze converged `x` before the bracket update.
 2. **Curve pillar on maturity.** A Sunday maturity paid Monday, so its last flow fell into the next segment (−0.15 bp repricing error). Fix: pillar on the adjusted payment date.
