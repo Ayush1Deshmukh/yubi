@@ -1,0 +1,3 @@
+# Exact pins for lint and coverage tooling (CI and `make lint` / `make coverage`).
+pyflakes==3.2.0
+coverage==7.6.9
