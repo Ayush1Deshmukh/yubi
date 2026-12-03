@@ -1,0 +1,34 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12.8"
+      - name: Install pinned dependencies
+        run: pip install --no-deps -r requirements.txt -r requirements-dev.txt
+      - name: Lint (pyflakes)
+        run: pyflakes src tests
+      - name: Tests with coverage gate
+        env:
+          PYTHONPATH: src
+          PYTHONHASHSEED: "0"
+        run: |
+          coverage run --source=src/bondengine -m pytest
+          coverage report --fail-under=90
+
+  docker:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: One-command end-to-end run (must finish < 3 min)
+        run: timeout 180 make run
+      - name: Test suite inside the container
+        run: make test-docker
